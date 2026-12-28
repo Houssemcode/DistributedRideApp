@@ -1,0 +1,8 @@
+# Server 3 Client Auth & Feedback Database (pipe-delimited, append-only event log)
+# Schema / Record structures:
+# PASSENGER|id|firstName|familyName|phoneNumber|email|passwordHash|wilaya
+#   - passwordHash: SHA-256 hex digest; wilaya: e.g. "16 - Algiers"
+# FEEDBACK|passengerId|rideId|sourceRole|feedback|timestamp
+#   - sourceRole: Passenger | Driver; feedback: Positive | Negative | Neutral; timestamp: yyyy-MM-dd HH:mm:ss
+PASSENGER|P-001|houssem|saifi|0793837238|houssemsaifi@gmail.com|77459b9b941bcb4714d0c121313c900ecf30541d158eb2b9b178cdb8eca6457e|16 - Algiers
+PASSENGER|P-002|houssem|saifi|0566383298|houssem@gmail.com|a665a45920422f9d417e4867efdc4fb8a04a1f3fff1fa07e998e86f7f7a27ae3|16 - Algiers

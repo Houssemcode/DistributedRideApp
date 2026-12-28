@@ -1,0 +1,21 @@
+# Server 2 Driver Database (pipe-delimited, append-only event log)
+# Demo password for pre-seeded drivers: driver123 (stored as SHA-256 hash)
+# Schema / Record structures:
+# DRIVER|id|firstName|familyName|phoneNumber|email|passwordHash|wilaya|vehicleType|rideType|maxPassengers|etaMinutes|available|imageName
+#   - rideType: STANDARD | PREMIUM; available: true | false; imageName: file inside srv2_db/images/
+# AVAILABILITY|driverId|available|timestamp
+#   - available: true | false; timestamp: yyyy-MM-dd HH:mm:ss
+# RIDE|driverId|rideSummary|timestamp
+#   - rideSummary: free text summary; timestamp: yyyy-MM-dd HH:mm:ss
+# FEEDBACK|driverId|rideId|sourceRole|feedback|timestamp
+#   - sourceRole: Passenger | Driver; feedback: Positive | Negative | Neutral; timestamp: yyyy-MM-dd HH:mm:ss
+DRIVER|D-001|Karim|Mansouri|0550111222|karim.mansouri@example.com|494d022492052a06f8f81949639a1d148c1051fa3d4e4688fbd96efe649cd382|Algiers|Renault Symbol|STANDARD|4|5|true|driver_1.png
+DRIVER|D-002|Yacine|Boudiaf|0550222333|yacine.boudiaf@example.com|494d022492052a06f8f81949639a1d148c1051fa3d4e4688fbd96efe649cd382|Algiers|Dacia Logan|STANDARD|4|8|true|driver_2.png
+DRIVER|D-003|Amine|Khelifi|0550333444|amine.khelifi@example.com|494d022492052a06f8f81949639a1d148c1051fa3d4e4688fbd96efe649cd382|Blida|Peugeot 208|STANDARD|4|10|true|driver_3.png
+DRIVER|D-004|Sofiane|Meziane|0550444555|sofiane.meziane@example.com|494d022492052a06f8f81949639a1d148c1051fa3d4e4688fbd96efe649cd382|Oran|Hyundai Accent|STANDARD|6|12|false|driver_4.png
+DRIVER|D-005|Nabil|Benali|0550555666|nabil.benali@example.com|494d022492052a06f8f81949639a1d148c1051fa3d4e4688fbd96efe649cd382|Algiers|Mercedes C-Class|PREMIUM|4|6|true|driver_5.png
+DRIVER|D-006|Ryad|Taleb|0550666777|ryad.taleb@example.com|494d022492052a06f8f81949639a1d148c1051fa3d4e4688fbd96efe649cd382|Constantine|Audi A4|PREMIUM|4|9|true|driver_6.png
+DRIVER|D-007|Mehdi|Hamidi|0550777888|mehdi.hamidi@example.com|494d022492052a06f8f81949639a1d148c1051fa3d4e4688fbd96efe649cd382|Oran|BMW 3 Series|PREMIUM|4|11|true|driver_7.png
+DRIVER|D-008|Tariq|Zerrouki|0550888999|tariq.zerrouki@example.com|494d022492052a06f8f81949639a1d148c1051fa3d4e4688fbd96efe649cd382|Algiers|Volkswagen Touareg|PREMIUM|6|15|false|driver_8.png
+RIDE|D-005|Ride R-001 / Passenger: houssem saifi / Instant / Pickup: iuhioipji / Status: Pending|2026-12-20 17:15:01
+RIDE|D-005|Ride R-002 / Passenger: houssem saifi / Instant / Pickup: kjkjk;io / Status: Pending|2026-12-28 20:26:26

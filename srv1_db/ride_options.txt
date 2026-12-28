@@ -1,0 +1,9 @@
+# Server 1 Ride Options Database (pipe-delimited, append-only; latest line per rideType wins)
+# Schema / Record structure:
+# RIDE_OPTION: rideType|basePrice|baseTravelTimeMinutes|distanceKm|maxPassengers|perExtraPassengerFee|description
+#   - rideType: STANDARD | PREMIUM
+#   - basePrice, distanceKm, perExtraPassengerFee: decimal numbers (DZD / km)
+#   - baseTravelTimeMinutes, maxPassengers: integers
+#   - description: free text ('|' replaced with '/')
+STANDARD|350.0|18|8.5|6|40.0|Comfortable everyday ride at an affordable fare
+PREMIUM|650.0|15|8.5|6|75.0|Higher-tier vehicle with priority pickup and extra comfort

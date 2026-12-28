@@ -1,0 +1,29 @@
+# Server 3 Client Rides Summary (append-only, blank-line-separated blocks matching project spec)
+# Schema / Block structure:
+# Client N:
+# Full Name: <passengerName>
+# Phone Number: <passengerPhone>
+# Email: <passengerEmail>
+# Selected Driver: <driverName>
+# Ride Type: Standard | Premium
+# Ride Mode: Instant | Scheduled
+# Feedback: Pending | Positive | Negative | Neutral
+
+Client 1:
+Full Name: houssem saifi
+Phone Number: 0793837238
+Email: houssemsaifi@gmail.com
+Selected Driver: Nabil Benali
+Ride Type: Premium
+Ride Mode: Instant
+Feedback: Pending
+
+Client 2:
+Full Name: houssem saifi
+Phone Number: 0566383298
+Email: houssem@gmail.com
+Selected Driver: Nabil Benali
+Ride Type: Premium
+Ride Mode: Instant
+Feedback: Pending
+

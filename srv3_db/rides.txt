@@ -1,0 +1,15 @@
+# Server 3 Rides Database (pipe-delimited, append-only event log)
+# Schema / Record structures:
+# RIDE|rideId|passengerId|passengerName|passengerPhone|passengerEmail|driverId|driverName|driverVehicleType|rideType|rideMode|status|passengerCount|estimatedPrice|estimatedTravelTimeMinutes|distanceKm|pickupLocation|scheduledPickupTime|createdAt|passengerFeedback|driverFeedback
+#   - rideType: STANDARD | PREMIUM; rideMode: INSTANT | SCHEDULED
+#   - status: PENDING | ACCEPTED | REJECTED | COMPLETED | CANCELLED
+#   - passengerFeedback, driverFeedback: optional (empty or POSITIVE | NEGATIVE | NEUTRAL)
+#   - scheduledPickupTime: empty for INSTANT rides; createdAt: yyyy-MM-dd HH:mm:ss
+# STATUS|rideId|newStatus|timestamp
+#   - newStatus: PENDING | ACCEPTED | REJECTED | COMPLETED | CANCELLED; timestamp: yyyy-MM-dd HH:mm:ss
+# P_FEEDBACK|rideId|feedback|timestamp
+#   - Passenger feedback; feedback: POSITIVE | NEGATIVE | NEUTRAL; timestamp: yyyy-MM-dd HH:mm:ss
+# D_FEEDBACK|rideId|feedback|timestamp
+#   - Driver feedback; feedback: POSITIVE | NEGATIVE | NEUTRAL; timestamp: yyyy-MM-dd HH:mm:ss
+RIDE|R-001|P-001|houssem saifi|0793837238|houssemsaifi@gmail.com|D-005|Nabil Benali|Mercedes C-Class|PREMIUM|INSTANT|PENDING|1|650.0|15|8.5|iuhioipji||2026-12-20 17:15:01||
+RIDE|R-002|P-002|houssem saifi|0566383298|houssem@gmail.com|D-005|Nabil Benali|Mercedes C-Class|PREMIUM|INSTANT|PENDING|1|650.0|15|8.5|kjkjk;io||2026-12-28 20:26:26||
