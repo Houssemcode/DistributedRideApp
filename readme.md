@@ -1,4 +1,4 @@
-# DistributedRideApp (`pwf`)
+# DistributedRideApp
 
 A distributed ride-booking application built with **Java RMI (Remote Method Invocation)** and a stateless **plain Java Swing** desktop client. The system is split into one client application (Passenger and Driver views) and three dedicated RMI servers, each managing its own thread-safe, append-only flat-file database while storing **zero data on the client side**.
 
